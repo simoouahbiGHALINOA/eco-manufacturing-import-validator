@@ -1,5 +1,5 @@
 {
-  "name": "eco-manufacturing-import-validator",
+  "name": "@eco/manufacturing-import-validator",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
